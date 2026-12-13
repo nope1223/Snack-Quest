@@ -1,0 +1,83 @@
+[
+  {
+    "id": "truffle-parmesan-fries",
+    "name": "Truffle Parmesan Fries",
+    "category": "savory",
+    "description": "Crispy fries tossed in truffle oil and finished with shaved Parmesan for a rich, savory crunch.",
+    "tags": ["truffle", "parmesan", "crispy"],
+    "image": "/images/truffle-parmesan-fries.jpg",
+    "alt": "Photo of Truffle Parmesan Fries topped with shaved Parmesan and herbs"
+  },
+  {
+    "id": "loaded-spicy-nachos",
+    "name": "Loaded Spicy Nachos",
+    "category": "savory",
+    "description": "Tortilla chips piled high with melted cheese, jalapenos, and zesty seasoning for a fiery bite.",
+    "tags": ["loaded", "spicy", "cheesy"],
+    "image": "/images/loaded-spicy-nachos.jpg",
+    "alt": "Photo of Loaded Spicy Nachos covered in melted cheese and jalapenos"
+  },
+  {
+    "id": "garlic-butter-pretzel-bites",
+    "name": "Garlic Butter Pretzel Bites",
+    "category": "savory",
+    "description": "Warm, soft pretzel bites brushed with garlic butter and a sprinkle of sea salt.",
+    "tags": ["garlic butter", "pretzel", "warm"],
+    "image": "/images/garlic-butter-pretzel-bites.jpg",
+    "alt": "Photo of Garlic Butter Pretzel Bites glistening with garlic butter and sea salt"
+  },
+  {
+    "id": "chocolate-croissant",
+    "name": "Chocolate Croissant",
+    "category": "sweet",
+    "description": "Flaky, buttery layers wrapped around rich dark chocolate for a warm, indulgent bite.",
+    "tags": ["chocolate", "flaky", "buttery"],
+    "image": "/images/chocolate-croissant.jpg",
+    "alt": "Photo of a Chocolate Croissant with golden flaky layers and melted chocolate"
+  },
+  {
+    "id": "strawberry-glazed-donut",
+    "name": "Strawberry Glazed Donut",
+    "category": "sweet",
+    "description": "A pillowy donut dipped in bright strawberry glaze with a sweet, fruity finish.",
+    "tags": ["strawberry", "glazed", "pillowy"],
+    "image": "/images/strawberry-glazed-donut.jpg",
+    "alt": "Photo of a Strawberry Glazed Donut with shiny pink strawberry icing"
+  },
+  {
+    "id": "cinnamon-sugar-churros",
+    "name": "Cinnamon Sugar Churros",
+    "category": "sweet",
+    "description": "Golden churros rolled in cinnamon sugar, crisp on the outside and soft inside.",
+    "tags": ["cinnamon sugar", "crisp", "golden"],
+    "image": "/images/cinnamon-sugar-churros.jpg",
+    "alt": "Photo of Cinnamon Sugar Churros dusted with cinnamon sugar"
+  },
+  {
+    "id": "iced-orange-sparkler",
+    "name": "Iced Orange Sparkler",
+    "category": "drinks",
+    "description": "Sparkling orange soda served over ice for a bright, fizzy refreshment.",
+    "tags": ["orange", "sparkling", "iced"],
+    "image": "/images/iced-orange-sparkler.jpg",
+    "alt": "Photo of an Iced Orange Sparkler with orange slices and ice in a tall glass"
+  },
+  {
+    "id": "mango-smoothie",
+    "name": "Mango Smoothie",
+    "category": "drinks",
+    "description": "Creamy mango blended into a smooth, tropical smoothie with sunny sweetness.",
+    "tags": ["mango", "creamy", "tropical"],
+    "image": "/images/mango-smoothie.jpg",
+    "alt": "Photo of a Mango Smoothie topped with mango slices in a tall glass"
+  },
+  {
+    "id": "iced-caramel-latte",
+    "name": "Iced Caramel Latte",
+    "category": "drinks",
+    "description": "Chilled espresso and milk sweetened with caramel over ice for a smooth pick-me-up.",
+    "tags": ["caramel", "espresso", "iced"],
+    "image": "/images/iced-caramel-latte.jpg",
+    "alt": "Photo of an Iced Caramel Latte with caramel drizzle over ice in a tall glass"
+  }
+]
